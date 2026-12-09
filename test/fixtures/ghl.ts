@@ -1,0 +1,68 @@
+// Example payloads copied from HighLevel's webhook documentation
+// (https://marketplace.gohighlevel.com/docs/webhook/ContactCreate, OpportunityCreate, AppointmentCreate).
+
+export const contactCreate = {
+  type: "ContactCreate",
+  locationId: "ve9EPM428h8vShlRW1KT",
+  id: "nmFmQEsNgz6AVpgLVUJ0",
+  address1: "3535 1st St N",
+  city: "ruDolomitebika",
+  state: "AL",
+  companyName: "Loram ipsum",
+  country: "DE",
+  source: "xyz form",
+  dateAdded: "2021-11-26T12:41:02.193Z",
+  dateUpdated: "2021-11-26T12:41:03.193Z",
+  dateOfBirth: "2000-01-05T00:00:00.000Z",
+  dnd: true,
+  email: "JohnDeo@gmail.comm",
+  additionalEmails: [{ email: "john.work@example.com" }],
+  name: "John Deo",
+  firstName: "John",
+  lastName: "Deo",
+  phone: "+919509597501",
+  phoneLabel: "Mobile",
+  additionalPhones: [{ phone: "+919509597502", phoneLabel: "Work" }],
+  postalCode: "452001",
+  tags: ["id magna sed Lorem", "Duis dolor commodo aliqua"],
+  website: "https://www.google.com/",
+  assignedTo: "nmFmQEsNgz6AVpgLVUJ0",
+  customFields: [{ id: "BcdmQEsNgz6AVpgLVUJ0", value: "XYZ Corp" }],
+};
+
+export const opportunityCreate = {
+  type: "OpportunityCreate",
+  locationId: "ve9EPM428h8vShlRW1KT",
+  id: "wWhVuzqpRuOA1ZVWi4FC",
+  assignedTo: "bNl8QNGXhIQJLv8eeASQ",
+  contactId: "cJAWDskpkJHbRbhAT7bs",
+  monetaryValue: 40,
+  name: "Loram ipsu",
+  pipelineId: "VDm7RPYC2GLUvdpKmBfC",
+  pipelineStageId: "e93ba61a-53b3-45e7-985a-c7732dbcdb69",
+  source: "Loram ipsu",
+  status: "open",
+  dateAdded: "2021-11-26T12:41:02.193Z",
+};
+
+export const appointmentCreate = {
+  type: "AppointmentCreate",
+  locationId: "0007BWpSzSwfiuSl0tR2",
+  appointment: {
+    id: "0007BWpSzSwfiuSl0tR2",
+    address: "https://example.com/meeting",
+    title: "Appointment with CRM Dev team",
+    calendarId: "BqTwX8QFwXzpegMve9EQ",
+    contactId: "9NkT25Vor1v4aQatFsv2",
+    groupId: "9NkT25Vor1v4aQatFsv2",
+    appointmentStatus: "confirmed",
+    assignedUserId: "YlWd2wuCAZQzh2cH1fVZ",
+    users: ["YlWd2wuCAZQzh2cH1fVZ", "9NkT25Vor1v4aQatFsv2"],
+    notes: "Some dummy note",
+    source: "booking_widget",
+    startTime: "2023-09-25T16:00:00+05:30",
+    endTime: "2023-09-25T16:00:00+05:30",
+    dateAdded: "2023-09-25T16:00:00+05:30",
+    dateUpdated: "2023-09-25T16:00:00+05:30",
+  },
+};
